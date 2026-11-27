@@ -249,8 +249,8 @@ print(f"Predicted price: {predicted_price:,.0f}")
 
 **[Muhammad Mahad]**
 
-- GitHub: [@your-username](https://github.com/M-MAHAD1)
-- LinkedIn: [Your Profile](https://www.linkedin.com/in/muhammadmahad-cs/)
+- GitHub: [https://github.com/M-MAHAD1](https://github.com/M-MAHAD1)
+- LinkedIn: [https://www.linkedin.com/in/muhammadmahad-cs/](https://www.linkedin.com/in/muhammadmahad-cs/)
 
 ---
 
